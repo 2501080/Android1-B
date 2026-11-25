@@ -1,0 +1,10 @@
+<resources>
+    <!-- 보라색 제목바는 레이아웃의 MaterialToolbar 로 표시 -->
+    <style name="Theme.Report" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+</resources>
