@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MultiMedia</string>
+
+    <string name="start">시작</string>
+    <string name="stop">중단</string>
+    <string name="button">Audio Play</string>
+
+    <string name="description">Jenifier</string>
+
+</resources>
